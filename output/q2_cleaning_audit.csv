@@ -1,0 +1,16 @@
+rule,affected_values,result
+Keep release stations whose Chicago time maps to one UTC instant,6,rows_rejected
+air_temperature_c must be between -50 and 50,0,set_missing
+wet_bulb_temperature_c must be between -50 and 50,0,set_missing
+relative_humidity_pct must be between 0 and 100,0,set_missing
+rain_intensity_mm_per_hour must be between 0 and 300,0,set_missing
+interval_rain_mm must be between 0 and 100,1,set_missing
+total_rain_mm must be between 0 and 2000,0,set_missing
+"precipitation_type_code must be 0, 40, 60 or 70",0,set_missing
+wind_direction_deg must be between 0 and 359,0,set_missing
+wind_speed_mps must be between 0 and 75,1,set_missing
+maximum_wind_speed_mps must be between 0 and 100,1,set_missing
+barometric_pressure_hpa must be between 850 and 1100,0,set_missing
+solar_radiation_w_m2 must be between -20 and 1500,0,set_missing
+battery_voltage_v must be between 0 and 20,0,set_missing
+Set solar_radiation_w_m2 from -20 up to 0 to zero,5044,set_to_zero
